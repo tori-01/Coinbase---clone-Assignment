@@ -1,0 +1,42 @@
+{
+    "properties": {
+        "articles": {
+            "items": {
+                "properties": {
+                    "description": {
+                        "type": "string"
+                    },
+                    "href": {
+                        "type": "string"
+                    },
+                    "image": {
+                        "type": "string"
+                    },
+                    "label": {
+                        "type": "string"
+                    },
+                    "title": {
+                        "type": "string"
+                    }
+                },
+                "required": [
+                    "title",
+                    "href"
+                ],
+                "type": "object"
+            },
+            "type": "array"
+        },
+        "description": {
+            "type": "string"
+        },
+        "title": {
+            "type": "string"
+        }
+    },
+    "required": [
+        "title",
+        "articles"
+    ],
+    "type": "object"
+}
